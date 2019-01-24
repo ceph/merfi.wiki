@@ -37,7 +37,7 @@ Bus 001 Device 003: ID 1050:0407 Yubico.com Yubikey 4 OTP+U2F+CCID
 ```
 
 ### Step 5: Install smartcard support for GPG.
-On CentOS 7 you'll need the following package for GPG to talk to pcscd:
+You'll need the following package for GPG to talk to pcscd:
 ```
 yum -y install gnupg2-smime
 ```
