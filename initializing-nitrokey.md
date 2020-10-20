@@ -99,15 +99,41 @@ gpg2 --card-status
 
 (Review the steps at [gpg-smartcard] if this is not working.)
 
-### TODO: changing the PINs
-
-TODO:
+### changing the PINs
 
 ```
-gpg2 --edit-card
 gpg/card> admin
-...
-gpg/card> q
+Admin commands are allowed
+
+gpg/card> passwd
+gpg: OpenPGP card no. XXXXX detected
+
+1 - change PIN
+2 - unblock PIN
+3 - change Admin PIN
+4 - set the Reset Code
+Q - quit
+
+Your selection? 1
+PIN changed.
+
+1 - change PIN
+2 - unblock PIN
+3 - change Admin PIN
+4 - set the Reset Code
+Q - quit
+
+Your selection? 3
+PIN changed.
+
+1 - change PIN
+2 - unblock PIN
+3 - change Admin PIN
+4 - set the Reset Code
+Q - quit
+
+Your selection? q
+
 ```
 
 For the love of all you hold dear, write these PINs down, because if you enter the admin PIN wrong three times, the Nitrokey must be sent back to the factory for resetting.
