@@ -179,7 +179,7 @@ At the next prompt, enter the passphrase that protects the private keyfile (mine
  └───────────────────────────────────────────────────────────────────────────┘
 ```
 
-Now GnuPG will prompt us for the Nitrokey's admin PIN. The factory default is "12345678", and this walkthrough is bad and does not tell you how to change this default, so let's enter "12345678" here.
+Now GnuPG may prompt us for the Nitrokey's admin PIN.
 ```
   ┌────────────────────────────────────────────────────┐
   │ Please enter the Admin PIN                         │
@@ -193,7 +193,6 @@ Now GnuPG will prompt us for the Nitrokey's admin PIN. The factory default is "1
   └────────────────────────────────────────────────────┘
 ```
 
-Now GnuPG will prompt us for the Nitrokey's admin PIN. The factory default is "12345678", and this walkthrough is bad and does not tell you how to change this default, so let's enter "12345678" here.
 
 Finally the key is moved. Quit the gpg prompt with "q", saving changes with "y":
 ```
