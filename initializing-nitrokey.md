@@ -157,7 +157,7 @@ gpg2 --edit-key kdreyer+test@redhat.com
 > keytocard
 ```
 
-This will prompt you `Really move the primary key? (y/N)`, because it is going to move (delete) the private key from ~/.gnupg into the Nitrokey. Hit `y` to continue.
+This will prompt you `Really move the primary key? (y/N)`, because it is going to move (delete) the private key from ~/.gnupg into the Nitrokey (leaving behind a ["stub" pointer](https://wiki.debian.org/GnuPG/StubKeys).). Hit `y` to continue.
 
 At the next prompt, make sure our key goes into the "signature" slot:
 ```
@@ -212,7 +212,7 @@ sec>  rsa4096 2019-01-24 [SC]
 uid           [ultimate] Ken Testing <kdreyer+test@redhat.com>
 ```
 
-See the "Card serial no" line? That means this entry is just a reference to the Nitrokey that contains the private key material.
+See the "Card serial no" line and the ">" character after "sec"? That means this entry is just [a reference](https://wiki.debian.org/GnuPG/StubKeys) to the Nitrokey that contains the private key material.
 
 Test a signature with the card:
 
