@@ -111,6 +111,11 @@ Troubleshooting:
   ```
   Solution: See the GPG_TTY environment variable above.
 
+* If you find the connection to the gpg-agent dies, you may need to enable persistent processes for your user account:
+  ```
+  loginctl enable-linger <user>
+  ```
+
 ### Epilogue: Configure sha256 signing
 
 The gnupg2 default is to use SHA1 for signatures, which is weak, and in fact apt-get will no longer process these signatures.
