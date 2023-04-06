@@ -99,7 +99,7 @@ export GPG_TTY=$(tty)
 ### Step 11: Test signing something
 Here's how I test signing a simple "hi" message with my `kdreyer@redhat.com` key:
 ```
-echo hi | gpg2 --clearsign kdreyer@redhat.com
+echo hi | gpg2 --clearsign -u kdreyer@redhat.com
 ```
 You should see a GPG-signed message on STDOUT.
 
