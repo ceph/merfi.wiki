@@ -111,10 +111,11 @@ Troubleshooting:
   ```
   Solution: See the GPG_TTY environment variable above.
 
-* If you find the connection to the gpg-agent dies, you may need to enable persistent processes for your user account:
+* If you find the connection to the `gpg-agent` dies, you may need to enable persistent processes for your user account. As root:
   ```
   loginctl enable-linger <user>
   ```
+  You can show a list of lingering users with `ls /var/lib/systemd/linger/`
 
 ### Epilogue: Configure sha256 signing
 
